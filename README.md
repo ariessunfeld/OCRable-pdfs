@@ -4,6 +4,8 @@ Convert scanned PDFs into pure-image PDFs, making them compatible with OCR-based
 
 Some older or scanned PDFs contain embedded images in formats that OCR tools struggle with. This script re-renders each page as a high-resolution PNG and stitches them back into a clean image-based PDF.
 
+This project is a collaboration with Claude Code (Model: Opus 4.5).
+
 ## Motivation
 
 Many academic papers hosted on services like the [NASA Astrophysics Data System (ADS)](https://ui.adsabs.harvard.edu/) are scanned documents from the 1960s–1990s. For example, [this 1985 conference paper on carbothermal lunar oxygen production](https://adsabs.harvard.edu/pdf/1985lbsa.conf..559C) is a scanned PDF that tools like NotebookLM may fail to OCR correctly in its original form. Running it through `pdf2images` produces a clean image-based PDF that these tools can process reliably:
